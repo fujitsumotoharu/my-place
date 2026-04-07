@@ -1,0 +1,9 @@
+{
+  "name": "my-place",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --dir apps/web dev",
+    "dev:admin": "pnpm --dir apps/admin start",
+    "install:all": "pnpm install"
+  }
+}
